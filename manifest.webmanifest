@@ -1,7 +1,7 @@
 {
   "name": "Мармур",
   "short_name": "Мармур",
-  "description": "Нічний бокс античних статуй у музеї",
+  "description": "Бокс античних статуй",
   "lang": "uk",
   "start_url": "./",
   "scope": "./",
