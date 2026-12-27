@@ -13,4 +13,5 @@
   ([записи](https://accad.osu.edu/research/motion-lab/system-data), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)).
   Для гри їх обрізано, віддзеркалено й перенесено на скелет статуй.
 - Шрифт: Cormorant, Christian Thalmann (SIL Open Font License).
+- Музика й звуки: створено для гри за допомогою ElevenLabs. Їх не можна брати окремо від гри.
 - Програми: three.js, Rapier. Їхні ліцензії: [licenses.txt](licenses.txt).
